@@ -4,9 +4,9 @@
 
 [⬅ 回酒館大廳](../README.md) ・ [📋 總表](index.md) ・ [🏷️ 標籤](tags.md) ・ [🍸 看不懂專區](explained.md)
 
-共 167 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
+共 172 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
 
-## ★（134）
+## ★（136）
 
 <table>
 <tr>
@@ -244,10 +244,14 @@
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3914.md"><img src="../images/m3914-teacher-copy-then-erase.png" width="240" alt="老師：黑板上的東西趕緊抄下來——也是老師 5 秒後"></a><br><a href="../memes/m3914.md">老師：黑板上的東西趕緊抄下來——也是老師 5 秒後</a><br><sub>👀 ★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3923.md"><img src="../images/m3923-have-you-seen-my-liver.png" width="240" alt="不好意思你有看到我的肝嗎？大概這麼大，我要帶他回去讀期末考了"></a><br><a href="../memes/m3923.md">不好意思你有看到我的肝嗎？大概這麼大，我要帶他回去讀期末考了</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3986.md"><img src="../images/m3986-alcohol-plus-ice-destroys-organs.png" width="240" alt="伏特加、茴香酒、威士忌、琴酒加冰塊都傷身：這冰塊真的很危險"></a><br><a href="../memes/m3986.md">伏特加、茴香酒、威士忌、琴酒加冰塊都傷身：這冰塊真的很危險</a><br><sub>👀 ★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4023.md"><img src="../images/m4023-untrustworthy-phrases-only-freshman-calculus.png" width="240" alt="不可信語句排名第一：先備知識只需一點微積分和線性代數"></a><br><a href="../memes/m4023.md">不可信語句排名第一：先備知識只需一點微積分和線性代數</a><br><sub>👀 ★</sub></td>
 </tr>
 </table>
 
-## ★★（14）
+## ★★（17）
 
 <table>
 <tr>
@@ -273,6 +277,11 @@
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3949.md"><img src="../images/m3949-wedding-invitation-paper.png" width="240" alt="寫成論文格式的婚禮邀請函——摘要、方法、結論、參考文獻一個都不能少"></a><br><a href="../memes/m3949.md">寫成論文格式的婚禮邀請函——摘要、方法、結論、參考文獻一個都不能少</a><br><sub>👀 ★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3974.md"><img src="../images/m3974-latex-in-messaging-utopia.png" width="240" alt="如果聊天軟體和社群都支援 LaTeX，社會會變這樣"></a><br><a href="../memes/m3974.md">如果聊天軟體和社群都支援 LaTeX，社會會變這樣</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4015.md"><img src="../images/m4015-physicist-assumed-nothing-differentiable.png" width="240" alt="物理學家：我們沒有假設任何東西。數學家：那函數可微嗎？"></a><br><a href="../memes/m4015.md">物理學家：我們沒有假設任何東西。數學家：那函數可微嗎？</a><br><sub>👀 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4032.md"><img src="../images/m4032-galaxy-brain-survivorship-bias-plane.png" width="240" alt="銀河大腦解倖存者偏差：把飛機改成長在沒被打中的地方"></a><br><a href="../memes/m4032.md">銀河大腦解倖存者偏差：把飛機改成長在沒被打中的地方</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4037.md"><img src="../images/m4037-high-degree-colleagues-selection-bias.png" width="240" alt="為什麼高學歷同事都很笨？因為聰明的早就在你看不到的層次了"></a><br><a href="../memes/m4037.md">為什麼高學歷同事都很笨？因為聰明的早就在你看不到的層次了</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 

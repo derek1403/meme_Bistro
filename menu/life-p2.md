@@ -108,10 +108,23 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3976.md"><img src="../images/m3976-three-insults-intelligence.png" width="240" alt="不知怎麼地，這三句全都是侮辱"></a><br><a href="../memes/m3976.md">不知怎麼地，這三句全都是侮辱</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3982.md"><img src="../images/m3982-spongebob-love-pontificating-but-shui-hen-shen.png" width="240" alt="我他媽超愛高談闊論，但我他媽只會留言「懂的都懂」"></a><br><a href="../memes/m3982.md">我他媽超愛高談闊論，但我他媽只會留言「懂的都懂」</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3983.md"><img src="../images/m3983-military-step-off-left-patrick-right.png" width="240" alt="軍人起步左腳，也是軍人的我：先踏右腳"></a><br><a href="../memes/m3983.md">軍人起步左腳，也是軍人的我：先踏右腳</a><br><sub>👀 ★</sub></td>
 </tr>
 </table>
 
-## ★★（136）
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3988.md"><img src="../images/m3988-crutches-with-wheels-graduation-design.png" width="240" alt="畢業設計：裝了輪子的拐杖，理念太超前被駁回"></a><br><a href="../memes/m3988.md">畢業設計：裝了輪子的拐杖，理念太超前被駁回</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4022.md"><img src="../images/m4022-time-travel-fear-short-drama.png" width="240" alt="短劇看多了，好害怕穿越：不會製鹽、不會造火藥，第一集就嘎了"></a><br><a href="../memes/m4022.md">短劇看多了，好害怕穿越：不會製鹽、不會造火藥，第一集就嘎了</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4030.md"><img src="../images/m4030-cat-in-starting-position-tv-sprint.png" width="240" alt="電視上短跑選手預備起跑，貓也在第一道蹲好了"></a><br><a href="../memes/m4030.md">電視上短跑選手預備起跑，貓也在第一道蹲好了</a><br><sub>👀 ★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4036.md"><img src="../images/m4036-dog-splashed-by-others-love-river.png" width="240" alt="別人的愛河，路過的我"></a><br><a href="../memes/m4036.md">別人的愛河，路過的我</a><br><sub>👀 ★</sub></td>
+</tr>
+</table>
+
+## ★★（139）
 
 <table>
 <tr>
@@ -353,6 +366,11 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3953.md"><img src="../images/m3953-stop-breathing-until-mrbeast.png" width="240" alt="我決定要停止呼吸，直到吉米·唐納森來我這隻影片下面留言（留言功能已關閉）"></a><br><a href="../memes/m3953.md">我決定要停止呼吸，直到吉米·唐納森來我這隻影片下面留言（留言功能已關閉）</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4016.md"><img src="../images/m4016-star-rail-trailblazer-suspicious-sand.png" width="240" alt="下一站下車的開拓者：這個沙子很可疑，這根小草我有些問題要問它"></a><br><a href="../memes/m4016.md">下一站下車的開拓者：這個沙子很可疑，這根小草我有些問題要問它</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4033.md"><img src="../images/m4033-bleach-dehumidifier-typhoon.png" width="240" alt="家人以為你拿出除濕機是因為颱風要來，但其實是因為死神要播了"></a><br><a href="../memes/m4033.md">家人以為你拿出除濕機是因為颱風要來，但其實是因為死神要播了</a><br><sub>🔤 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4038.md"><img src="../images/m4038-kayano-ai-konosuba-rainbow-pose.png" width="240" alt="這個彩虹是什麼？茅野愛衣親自示範"></a><br><a href="../memes/m4038.md">這個彩虹是什麼？茅野愛衣親自示範</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 
@@ -365,7 +383,7 @@
 </tr>
 </table>
 
-## ⚠️ 需斟酌（369）
+## ⚠️ 需斟酌（372）
 
 > 以下迷因涉及性、死亡、種族、宗教、政治等敏感題材，點開前請確認你能接受。
 
@@ -4054,6 +4072,36 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3956.md"><img src="../images/m3956-sid-modifies-yuyuko-fumo.png" width="240" alt="胡迪和巴斯驚恐地看著——阿薛正在改造幽幽子 fumo"></a><br><a href="../memes/m3956.md">胡迪和巴斯驚恐地看著——阿薛正在改造幽幽子 fumo</a><br><sub>👀 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>消防員救出的豬，幾個月後變成香腸送回來致謝 — ⚠️ 動物死亡</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3977.md"><img src="../images/m3977-firefighters-rescued-pigs-sausage.png" width="240" alt="消防員救出的豬，幾個月後變成香腸送回來致謝"></a><br><a href="../memes/m3977.md">消防員救出的豬，幾個月後變成香腸送回來致謝</a><br><sub>🔥 ★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>櫃子裡的兩具心肺復甦訓練假人看起來玩得比我還開心 — ⚠️ 輕微性暗示</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3996.md"><img src="../images/m3996-cpr-dummies-in-cabinet.png" width="240" alt="櫃子裡的兩具心肺復甦訓練假人看起來玩得比我還開心"></a><br><a href="../memes/m3996.md">櫃子裡的兩具心肺復甦訓練假人看起來玩得比我還開心</a><br><sub>👀 ★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>可莉的奶香充斥著我的味蕾 — ⚠️ 輕微性暗示</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3997.md"><img src="../images/m3997-klee-7eleven-cream-baked-rice.png" width="240" alt="可莉的奶香充斥著我的味蕾"></a><br><a href="../memes/m3997.md">可莉的奶香充斥著我的味蕾</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 

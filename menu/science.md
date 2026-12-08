@@ -4,9 +4,9 @@
 
 [⬅ 回酒館大廳](../README.md) ・ [📋 總表](index.md) ・ [🏷️ 標籤](tags.md) ・ [🍸 看不懂專區](explained.md)
 
-共 243 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
+共 250 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
 
-## ★（105）
+## ★（108）
 
 <table>
 <tr>
@@ -193,9 +193,14 @@
 <td align="center" valign="top" width="33%"><a href="../memes/m3880.md"><img src="../images/m3880-einstein-speed-is-relative.jpg" width="240" alt="警官，你聽我說啦，速度其實是相對的"></a><br><a href="../memes/m3880.md">警官，你聽我說啦，速度其實是相對的</a><br><sub>👀 ★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3968.md"><img src="../images/m3968-law-students-physics-students.png" width="240" alt="法學院學生守法，物理系學生遵守物理定律"></a><br><a href="../memes/m3968.md">法學院學生守法，物理系學生遵守物理定律</a><br><sub>🔤 ★</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4012.md"><img src="../images/m4012-schrodinger-dishes-cabinet.png" width="240" alt="薛丁格的碗盤：不打開櫃子，就不知道哪個先破"></a><br><a href="../memes/m4012.md">薛丁格的碗盤：不打開櫃子，就不知道哪個先破</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4040.md"><img src="../images/m4040-text-layout-kinematics.png" width="240" alt="用排版演示物理：等加速度、斜拋、等速、疏密波"></a><br><a href="../memes/m4040.md">用排版演示物理：等加速度、斜拋、等速、疏密波</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4042.md"><img src="../images/m4042-law-students-physics-students-obey-laws.png" width="240" alt="法學院學生守法，物理系學生也從沒違反過物理定律"></a><br><a href="../memes/m4042.md">法學院學生守法，物理系學生也從沒違反過物理定律</a><br><sub>👀 ★</sub></td>
+</tr>
 </table>
 
-## ★★（83）
+## ★★（85）
 
 <table>
 <tr>
@@ -342,10 +347,14 @@
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3967.md"><img src="../images/m3967-radar-convection-swole-doge-cheems.jpg" width="240" alt="對流在外海時：大雷雨訊息，發！——上陸時："></a><br><a href="../memes/m3967.md">對流在外海時：大雷雨訊息，發！——上陸時：</a><br><sub>👀 ★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3973.md"><img src="../images/m3973-double-pendulum-bear-behind-cub.png" width="240" alt="單擺小熊，背後是雙擺大熊"></a><br><a href="../memes/m3973.md">單擺小熊，背後是雙擺大熊</a><br><sub>🧠👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4010.md"><img src="../images/m4010-snoring-roommates-standing-wave.png" width="240" alt="被兩個會打呼的室友包夾：調好距離產生駐波，站在節點就聽不到"></a><br><a href="../memes/m4010.md">被兩個會打呼的室友包夾：調好距離產生駐波，站在節點就聽不到</a><br><sub>🧠 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4041.md"><img src="../images/m4041-cwa-slide-convection-doge-cheems.png" width="240" alt="對流在外海時是猛犬，上陸時變 Cheems"></a><br><a href="../memes/m4041.md">對流在外海時是猛犬，上陸時變 Cheems</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 
-## ★★★（9）
+## ★★★（10）
 
 <table>
 <tr>
@@ -363,9 +372,12 @@
 <td align="center" valign="top" width="33%"><a href="../memes/m3274.md"><img src="../images/m3274-astronomy-mask-equations.png" width="240" alt="天文學，你為什麼總是戴著那張面具？"></a><br><a href="../memes/m3274.md">天文學，你為什麼總是戴著那張面具？</a><br><sub>🧠 ★★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3669.md"><img src="../images/m3669-annihilate-u-operators.png" width="240" alt="我們只做一件事：annihilate u（湮滅 u）"></a><br><a href="../memes/m3669.md">我們只做一件事：annihilate u（湮滅 u）</a><br><sub>🧠🔤 ★★★</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4026.md"><img src="../images/m4026-zee-qft-physicists-not-mathematicians.png" width="240" alt="Zee《量子場論》：既然我們是物理學家而非數學家"></a><br><a href="../memes/m4026.md">Zee《量子場論》：既然我們是物理學家而非數學家</a><br><sub>👀 ★★★</sub></td>
+</tr>
 </table>
 
-## ⚠️ 需斟酌（46）
+## ⚠️ 需斟酌（47）
 
 > 以下迷因涉及性、死亡、種族、宗教、政治等敏感題材，點開前請確認你能接受。
 
@@ -824,6 +836,16 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3899.md"><img src="../images/m3899-queen-bee-roast.png" width="240" alt="我就像是女王蜂一樣——女王蜂就是個婊子"></a><br><a href="../memes/m3899.md">我就像是女王蜂一樣——女王蜂就是個婊子</a><br><sub>👀 ★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>咆哮族化合物與田所格子 — ⚠️ 網路惡搞梗（淫夢）</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3978.md"><img src="../images/m3978-howling-compounds-tadokoro-lattice.png" width="240" alt="咆哮族化合物與田所格子"></a><br><a href="../memes/m3978.md">咆哮族化合物與田所格子</a><br><sub>🔤🧠 ★★</sub></td>
 </tr>
 </table>
 

@@ -4,7 +4,7 @@
 
 [⬅ 回酒館大廳](../README.md) ・ [📋 總表](index.md) ・ [🏷️ 標籤](tags.md) ・ [🍸 看不懂專區](explained.md)
 
-共 383 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
+共 386 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
 
 ## ★（244）
 
@@ -443,7 +443,7 @@
 </tr>
 </table>
 
-## ★★（56）
+## ★★（57）
 
 <table>
 <tr>
@@ -542,10 +542,11 @@
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3910.md"><img src="../images/m3910-japanese-names-taiwanese-puns.png" width="240" alt="想取一個一看就知道是台灣人的日本名字：森上梅友前"></a><br><a href="../memes/m3910.md">想取一個一看就知道是台灣人的日本名字：森上梅友前</a><br><sub>🔤 ★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3943.md"><img src="../images/m3943-zhao-yuzheng-bipolar.jpg" width="240" alt="月經難聽就講生理期很難嗎？——你趙玉政發作喔"></a><br><a href="../memes/m3943.md">月經難聽就講生理期很難嗎？——你趙玉政發作喔</a><br><sub>🔤 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3993.md"><img src="../images/m3993-cant-marry-crush-merry-christmas.png" width="240" alt="If you can't marry your crush, then merry christmas"></a><br><a href="../memes/m3993.md">If you can't marry your crush, then merry christmas</a><br><sub>🔤 ★★</sub></td>
 </tr>
 </table>
 
-## ⚠️ 需斟酌（83）
+## ⚠️ 需斟酌（85）
 
 > 以下迷因涉及性、死亡、種族、宗教、政治等敏感題材，點開前請確認你能接受。
 
@@ -1374,6 +1375,26 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3911.md"><img src="../images/m3911-su-po-ya-spanish.png" width="240" alt="台灣跆拳道選手的羅馬拼音在西班牙語圈推特造成轟動"></a><br><a href="../memes/m3911.md">台灣跆拳道選手的羅馬拼音在西班牙語圈推特造成轟動</a><br><sub>👀 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>物理老師好像都基督教的：整節課都在說 g 設 10 — ⚠️ 宗教</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4017.md"><img src="../images/m4017-physics-teacher-christian-g-equals-10.png" width="240" alt="物理老師好像都基督教的：整節課都在說 g 設 10"></a><br><a href="../memes/m4017.md">物理老師好像都基督教的：整節課都在說 g 設 10</a><br><sub>🔤 ★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>0 分作文《心靈的選擇》：螢光筆直著一畫，全是髒話 — ⚠️ 髒話</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4028.md"><img src="../images/m4028-zero-score-essay-hidden-curses.png" width="240" alt="0 分作文《心靈的選擇》：螢光筆直著一畫，全是髒話"></a><br><a href="../memes/m4028.md">0 分作文《心靈的選擇》：螢光筆直著一畫，全是髒話</a><br><sub>👀 ★</sub></td>
 </tr>
 </table>
 

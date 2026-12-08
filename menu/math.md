@@ -4,9 +4,9 @@
 
 [⬅ 回酒館大廳](../README.md) ・ [📋 總表](index.md) ・ [🏷️ 標籤](tags.md) ・ [🍸 看不懂專區](explained.md)
 
-共 400 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
+共 416 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
 
-## ★（114）
+## ★（117）
 
 <table>
 <tr>
@@ -208,9 +208,14 @@
 <td align="center" valign="top" width="33%"><a href="../memes/m3903.md"><img src="../images/m3903-plus-equals-times.jpg" width="240" alt="2+2=4、2×2=4，所以 + = ×——愛因斯坦被架住：冷靜！冷靜！"></a><br><a href="../memes/m3903.md">2+2=4、2×2=4，所以 + = ×——愛因斯坦被架住：冷靜！冷靜！</a><br><sub>👀 ★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3969.md"><img src="../images/m3969-math-girls-fight-boys-hug.png" width="240" alt="3+3、3×3、3³ 吵架；2²、2+2、2×2 抱在一起"></a><br><a href="../memes/m3969.md">3+3、3×3、3³ 吵架；2²、2+2、2×2 抱在一起</a><br><sub>👀 ★</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3995.md"><img src="../images/m3995-n-cats-n-plus-1-litter-boxes.png" width="240" alt="n 隻貓要準備 n+1 個貓砂盆：我沒有貓砂盆，所以養了 −1 隻貓"></a><br><a href="../memes/m3995.md">n 隻貓要準備 n+1 個貓砂盆：我沒有貓砂盆，所以養了 −1 隻貓</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4019.md"><img src="../images/m4019-combination-lock-should-be-permutation-lock.png" width="240" alt="密碼鎖技術上應該叫排列鎖，不是組合鎖"></a><br><a href="../memes/m4019.md">密碼鎖技術上應該叫排列鎖，不是組合鎖</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4020.md"><img src="../images/m4020-qed-square-thought-checkbox.png" width="240" alt="Q.E.D. 的方塊：我一直以為是讓我們確認懂了可以打勾"></a><br><a href="../memes/m4020.md">Q.E.D. 的方塊：我一直以為是讓我們確認懂了可以打勾</a><br><sub>👀 ★</sub></td>
+</tr>
 </table>
 
-## ★★（188）
+## ★★（200）
 
 <table>
 <tr>
@@ -544,10 +549,30 @@
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3925.md"><img src="../images/m3925-rational-circles-no-intersection.png" width="240" alt="兩個有理數圓明明畫起來相交，交集卻是空集合"></a><br><a href="../memes/m3925.md">兩個有理數圓明明畫起來相交，交集卻是空集合</a><br><sub>🧠 ★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3962.md"><img src="../images/m3962-galaxy-brain-survivorship-plane.png" width="240" alt="倖存者偏差飛機 vs 銀河大腦：把飛機做在子彈打不到的地方"></a><br><a href="../memes/m3962.md">倖存者偏差飛機 vs 銀河大腦：把飛機做在子彈打不到的地方</a><br><sub>🧠👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3979.md"><img src="../images/m3979-old-school-math-riemann-peach-blossom.png" width="240" alt="照古法數學這個速度，說不定黎曼猜想都被人類解決了"></a><br><a href="../memes/m3979.md">照古法數學這個速度，說不定黎曼猜想都被人類解決了</a><br><sub>👀 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3985.md"><img src="../images/m3985-ramanujan-dream-goddess-claude-gpt.png" width="240" alt="拉馬努金：公式都是女神在夢裡教我的——他夢裡的女神"></a><br><a href="../memes/m3985.md">拉馬努金：公式都是女神在夢裡教我的——他夢裡的女神</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3989.md"><img src="../images/m3989-bad-math-joke-glasses-sqrt-minus-16.png" width="240" alt="戴眼鏡的人叫什麼？√−16"></a><br><a href="../memes/m3989.md">戴眼鏡的人叫什麼？√−16</a><br><sub>🔤🧠 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3992.md"><img src="../images/m3992-weakest-exponential-beats-strongest-polynomial.png" width="240" alt="最弱的指數成長 vs 最強的多項式成長"></a><br><a href="../memes/m3992.md">最弱的指數成長 vs 最強的多項式成長</a><br><sub>🧠 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3999.md"><img src="../images/m3999-two-buttons-math-books-obviously.png" width="240" alt="讀數學家寫的書：看一頁就不想看，還是讀一行就讀不下去"></a><br><a href="../memes/m3999.md">讀數學家寫的書：看一頁就不想看，還是讀一行就讀不下去</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4005.md"><img src="../images/m4005-claude-riemann-proof-250000-pages.png" width="240" alt="Claude：這是我的黎曼猜想證明（250,000 頁）"></a><br><a href="../memes/m4005.md">Claude：這是我的黎曼猜想證明（250,000 頁）</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4007.md"><img src="../images/m4007-clay-institute-millennium-wall-ai.png" width="240" alt="克雷數學研究所千禧年大獎牆：Claude 和 GPT 已經在排隊"></a><br><a href="../memes/m4007.md">克雷數學研究所千禧年大獎牆：Claude 和 GPT 已經在排隊</a><br><sub>👀 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4008.md"><img src="../images/m4008-platinum-ai-rushes-past-riemann.png" width="240" alt="白金 AI：抱歉讓讓，借個過啊"></a><br><a href="../memes/m4008.md">白金 AI：抱歉讓讓，借個過啊</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4011.md"><img src="../images/m4011-tutor-wei-wei-fen-ji-ji.png" width="240" alt="家教在那邊「微微分」：你是我微一的微一"></a><br><a href="../memes/m4011.md">家教在那邊「微微分」：你是我微一的微一</a><br><sub>🔤 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4018.md"><img src="../images/m4018-jensen-inequality-two-huangs.png" width="240" alt="兩個姓黃的人捲進同一個外遇風暴，只有一個人承擔後果：Jensen 不等式"></a><br><a href="../memes/m4018.md">兩個姓黃的人捲進同一個外遇風暴，只有一個人承擔後果：Jensen 不等式</a><br><sub>🔤 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4021.md"><img src="../images/m4021-spongebob-lhopital-loop.png" width="240" alt="不能用羅必達……我需要它！結果越微越回去"></a><br><a href="../memes/m4021.md">不能用羅必達……我需要它！結果越微越回去</a><br><sub>🧠 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4035.md"><img src="../images/m4035-integral-x3-u-sub-still-typing.png" width="240" alt="∫x³dx 用 u = x³ 代換：到今天他還在輸入中"></a><br><a href="../memes/m4035.md">∫x³dx 用 u = x³ 代換：到今天他還在輸入中</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 
-## ★★★（65）
+## ★★★（66）
 
 <table>
 <tr>
@@ -664,6 +689,7 @@
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3794.md"><img src="../images/m3794-matrix-world-strang.png" width="240" alt="Matrix World：一張圖看懂所有矩陣的分類"></a><br><a href="../memes/m3794.md">Matrix World：一張圖看懂所有矩陣的分類</a><br><sub>🧠 ★★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3972.md"><img src="../images/m3972-mom-full-name-complex-quotient-ring.png" width="240" alt="媽媽叫你全名時：ℝ[x]/⟨x²+1⟩"></a><br><a href="../memes/m3972.md">媽媽叫你全名時：ℝ[x]/⟨x²+1⟩</a><br><sub>🧠 ★★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3998.md"><img src="../images/m3998-sum-naturals-vs-half-factorial.png" width="240" alt="自然數總和是 −1/12？不，0.5 個物體恰好有 √π/2 種排法"></a><br><a href="../memes/m3998.md">自然數總和是 −1/12？不，0.5 個物體恰好有 √π/2 種排法</a><br><sub>🧠 ★★★</sub></td>
 </tr>
 </table>
 

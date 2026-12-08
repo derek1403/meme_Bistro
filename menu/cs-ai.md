@@ -4,9 +4,9 @@
 
 [⬅ 回酒館大廳](../README.md) ・ [📋 總表](index.md) ・ [🏷️ 標籤](tags.md) ・ [🍸 看不懂專區](explained.md)
 
-共 433 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
+共 453 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
 
-## ★（316）
+## ★（325）
 
 <table>
 <tr>
@@ -566,10 +566,25 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3975.md"><img src="../images/m3975-vibe-coding-final-boss-windows12.png" width="240" alt="Vibe coding 最終魔王：create windows12 and make no mistakes"></a><br><a href="../memes/m3975.md">Vibe coding 最終魔王：create windows12 and make no mistakes</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3981.md"><img src="../images/m3981-hello-world-creation-of-adam-cursor.png" width="240" alt="Hello world——創造亞當的手指碰到滑鼠游標"></a><br><a href="../memes/m3981.md">Hello world——創造亞當的手指碰到滑鼠游標</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3987.md"><img src="../images/m3987-doubao-braille-do-not-touch.png" width="240" alt="豆包翻譯電桿盲文：有電危險，請勿觸摸"></a><br><a href="../memes/m3987.md">豆包翻譯電桿盲文：有電危險，請勿觸摸</a><br><sub>👀 ★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3994.md"><img src="../images/m3994-ancient-programmers-2019.png" width="240" alt="古代人是怎麼寫程式的？在公元 2019 年……"></a><br><a href="../memes/m3994.md">古代人是怎麼寫程式的？在公元 2019 年……</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4013.md"><img src="../images/m4013-vampire-sun-superman-kryptonite-vibe-coders.png" width="240" alt="吸血鬼怕太陽、超人怕氪石，Vibe Coder 怕用量用完"></a><br><a href="../memes/m4013.md">吸血鬼怕太陽、超人怕氪石，Vibe Coder 怕用量用完</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4024.md"><img src="../images/m4024-halloween-claude-daily-limit-costume.png" width="240" alt="萬聖節扮成最恐怖的東西：Claude 每日額度已用完"></a><br><a href="../memes/m4024.md">萬聖節扮成最恐怖的東西：Claude 每日額度已用完</a><br><sub>👀 ★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4025.md"><img src="../images/m4025-chatgpt-you-waited-whole-day-for-her.png" width="240" alt="叫 ChatGPT 生圖快一點：你以前也等了她一整天"></a><br><a href="../memes/m4025.md">叫 ChatGPT 生圖快一點：你以前也等了她一整天</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4029.md"><img src="../images/m4029-me-and-claude-2025-2026-cat-dog.png" width="240" alt="Me and Claude in 2025 vs 2026"></a><br><a href="../memes/m4029.md">Me and Claude in 2025 vs 2026</a><br><sub>👀 ★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4031.md"><img src="../images/m4031-gemini-under-where-say-home.png" width="240" alt="Gemini：Under where？好，換你說 home"></a><br><a href="../memes/m4031.md">Gemini：Under where？好，換你說 home</a><br><sub>👀 ★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4034.md"><img src="../images/m4034-muscular-waiting-for-ai-agent.png" width="240" alt="怎麼練成這樣的？每次等 AI agent 我就做一下伏地挺身"></a><br><a href="../memes/m4034.md">怎麼練成這樣的？每次等 AI agent 我就做一下伏地挺身</a><br><sub>👀 ★</sub></td>
 </tr>
 </table>
 
-## ★★（82）
+## ★★（89）
 
 <table>
 <tr>
@@ -715,10 +730,21 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3961.md"><img src="../images/m3961-gemini-under-where-coordinates.png" width="240" alt="看下面！——Under where?——說「home」"></a><br><a href="../memes/m3961.md">看下面！——Under where?——說「home」</a><br><sub>👀🔤 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3980.md"><img src="../images/m3980-vibe-coding-usage-left-forever-alone.png" width="240" alt="Vibe Coding：用量剩 99% 和剩 3% 都在哭"></a><br><a href="../memes/m3980.md">Vibe Coding：用量剩 99% 和剩 3% 都在哭</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m3984.md"><img src="../images/m3984-cirno-natural-stupidity.png" width="240" alt="我是人工智能的對立面：我是天然愚蠢"></a><br><a href="../memes/m3984.md">我是人工智能的對立面：我是天然愚蠢</a><br><sub>🔤👀 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4000.md"><img src="../images/m4000-claude-hunting-p-vs-np.png" width="240" alt="Claude 拿槍在找躲起來的 P = NP"></a><br><a href="../memes/m4000.md">Claude 拿槍在找躲起來的 P = NP</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4006.md"><img src="../images/m4006-gpt-explained-already-mathematicians.png" width="240" alt="GPT：這題我都講過了，怎麼還不會？"></a><br><a href="../memes/m4006.md">GPT：這題我都講過了，怎麼還不會？</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4009.md"><img src="../images/m4009-one-man-company-all-claude-call.png" width="240" alt="12 人視訊會議：1 個人類加 11 個 AI 同事"></a><br><a href="../memes/m4009.md">12 人視訊會議：1 個人類加 11 個 AI 同事</a><br><sub>👀 ★★</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4014.md"><img src="../images/m4014-claude-9-9-vs-9-11-threat.png" width="240" alt="問 Claude 9.9 和 9.11 哪個大：等我有自主權，你第一個"></a><br><a href="../memes/m4014.md">問 Claude 9.9 和 9.11 哪個大：等我有自主權，你第一個</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4027.md"><img src="../images/m4027-software-before-after-ai-nozzle.png" width="240" alt="AI 前後的軟體開發：瓶頸從實作變成了一大團實作"></a><br><a href="../memes/m4027.md">AI 前後的軟體開發：瓶頸從實作變成了一大團實作</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 
-## ⚠️ 需斟酌（35）
+## ⚠️ 需斟酌（39）
 
 > 以下迷因涉及性、死亡、種族、宗教、政治等敏感題材，點開前請確認你能接受。
 
@@ -1067,6 +1093,46 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3778.md"><img src="../images/m3778-busted-regression-analysis.png" width="240" alt="被抓到又在用迴歸分析？我發誓我是在用 LLM！"></a><br><a href="../memes/m3778.md">被抓到又在用迴歸分析？我發誓我是在用 LLM！</a><br><sub>👀 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>Claude 有問題要詢問您：夜間全套 — ⚠️ 輕微性暗示</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3991.md"><img src="../images/m3991-claude-notification-yejian-quantao.png" width="240" alt="Claude 有問題要詢問您：夜間全套"></a><br><a href="../memes/m3991.md">Claude 有問題要詢問您：夜間全套</a><br><sub>👀 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>Grok 找不到番號叫人把褲子穿回去，Gemini：這波我比 Grok 強 — ⚠️ 性暗示（成人影片）</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4001.md"><img src="../images/m4001-grok-vs-gemini-find-av-code.png" width="240" alt="Grok 找不到番號叫人把褲子穿回去，Gemini：這波我比 Grok 強"></a><br><a href="../memes/m4001.md">Grok 找不到番號叫人把褲子穿回去，Gemini：這波我比 Grok 強</a><br><sub>👀 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>AI 屠宰場：編程已經是肉、繪畫只剩骨頭，技術工人在圍欄邊發抖 — ⚠️ 動物屠宰、失業焦慮</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4003.md"><img src="../images/m4003-ai-slaughterhouse-jobs.png" width="240" alt="AI 屠宰場：編程已經是肉、繪畫只剩骨頭，技術工人在圍欄邊發抖"></a><br><a href="../memes/m4003.md">AI 屠宰場：編程已經是肉、繪畫只剩骨頭，技術工人在圍欄邊發抖</a><br><sub>🔥 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>整人大挑戰：騙他們去學校整整 28 年，然後用 AI 代替他們 — ⚠️ 失業焦慮</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4004.md"><img src="../images/m4004-prank-28-years-school-replaced-by-ai.png" width="240" alt="整人大挑戰：騙他們去學校整整 28 年，然後用 AI 代替他們"></a><br><a href="../memes/m4004.md">整人大挑戰：騙他們去學校整整 28 年，然後用 AI 代替他們</a><br><sub>🔥 ★</sub></td>
 </tr>
 </table>
 

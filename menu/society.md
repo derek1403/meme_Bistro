@@ -4,7 +4,7 @@
 
 [⬅ 回酒館大廳](../README.md) ・ [📋 總表](index.md) ・ [🏷️ 標籤](tags.md) ・ [🍸 看不懂專區](explained.md)
 
-共 495 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
+共 498 張。依難度排序：★ 一看就懂 → ★★★ 要有學科背景。
 
 ## ★（213）
 
@@ -387,7 +387,7 @@
 </tr>
 </table>
 
-## ★★（48）
+## ★★（50）
 
 <table>
 <tr>
@@ -473,9 +473,13 @@
 <td align="center" valign="top" width="33%"><a href="../memes/m3896.md"><img src="../images/m3896-lu-xun-men-dressing-as-women.png" width="240" alt="魯迅：我們中國最偉大最永久的藝術就是男人扮女人——這話我還真說過"></a><br><a href="../memes/m3896.md">魯迅：我們中國最偉大最永久的藝術就是男人扮女人——這話我還真說過</a><br><sub>👀 ★★</sub></td>
 <td align="center" valign="top" width="33%"><a href="../memes/m3958.md"><img src="../images/m3958-flattery-for-money.png" width="240" alt="這是什麼車啊，怎麼旁邊還站著貂蟬啊——這碗飯就該你吃"></a><br><a href="../memes/m3958.md">這是什麼車啊，怎麼旁邊還站著貂蟬啊——這碗飯就該你吃</a><br><sub>👀 ★★</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m3990.md"><img src="../images/m3990-miku-illya-city-council-long-name.png" width="240" alt="伊莉雅要參選市議員：初音求她不要，因為開票要唸全名"></a><br><a href="../memes/m3990.md">伊莉雅要參選市議員：初音求她不要，因為開票要唸全名</a><br><sub>👀 ★★</sub></td>
+<td align="center" valign="top" width="33%"><a href="../memes/m4002.md"><img src="../images/m4002-jensen-huang-ave-mujica-restoration.png" width="240" alt="黃仁勳 × Ave Mujica：現在正是復權的時刻"></a><br><a href="../memes/m4002.md">黃仁勳 × Ave Mujica：現在正是復權的時刻</a><br><sub>👀 ★★</sub></td>
+</tr>
 </table>
 
-## ⚠️ 需斟酌（234）
+## ⚠️ 需斟酌（235）
 
 > 以下迷因涉及性、死亡、種族、宗教、政治等敏感題材，點開前請確認你能接受。
 
@@ -2814,6 +2818,16 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../memes/m3954.md"><img src="../images/m3954-which-is-unethical-quiz.jpg" width="240" alt="下列哪項違反倫理道德？A 毆打妻子 B 嘗一口豬肉 C 限制女性自由 D 與幼童成婚"></a><br><a href="../memes/m3954.md">下列哪項違反倫理道德？A 毆打妻子 B 嘗一口豬肉 C 限制女性自由 D 與幼童成婚</a><br><sub>🔥 ★★</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary>央視：校園暴力施暴者高達兩成為男性！ — ⚠️ 校園暴力、性別議題</summary>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../memes/m4039.md"><img src="../images/m4039-cctv-school-violence-two-tenths-male.png" width="240" alt="央視：校園暴力施暴者高達兩成為男性！"></a><br><a href="../memes/m4039.md">央視：校園暴力施暴者高達兩成為男性！</a><br><sub>👀 ★★</sub></td>
 </tr>
 </table>
 
